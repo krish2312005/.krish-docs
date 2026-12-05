@@ -1,0 +1,16 @@
+@document title="Hello, Krish" {
+    @meta {
+        author: "Your name"
+        version: "1.0"
+    }
+
+    @section title="Welcome" {
+        This is my first document written in Krish.
+
+        I can add another paragraph after a blank line.
+    }
+
+    @section title="Next steps" {
+        Add a table, a code sample, or another section as your document grows.
+    }
+}
