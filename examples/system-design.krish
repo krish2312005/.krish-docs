@@ -1,0 +1,33 @@
+@document title="System Design Notes" {
+    @meta {
+        author: "Krish Patel"
+        version: "1.0"
+    }
+
+    @section title="Architecture" {
+        The system has a frontend and a backend.
+
+        @grid columns=2 gap=16 {
+            @table title="Frontend" {
+                | Component | Responsibility |
+                | Editor | Source editing |
+                | Preview | Rendered output |
+            }
+
+            @table title="Backend" {
+                | Component | Responsibility |
+                | Parser | Reads Krish syntax |
+                | Renderer | Produces HTML |
+            }
+        }
+    }
+
+    @section title="Example code" {
+        The code block is displayed as code, not interpreted or executed.
+
+        ```python
+        def greet(name):
+            print(f"Hello, {name}!")
+        ```
+    }
+}
